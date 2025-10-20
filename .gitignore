@@ -13,7 +13,6 @@
 !.clang-format
 !.cpplint
 !.editorconfig
-!.env
 !.eslintignore
 !.eslintrc.js
 !.eslintrc.yaml

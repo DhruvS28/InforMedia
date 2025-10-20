@@ -25,9 +25,9 @@
 	border-radius: 10px;
 }
 
-.imdb-title,
-.imdb-year,
-.imdb-runtime {
+.tmdb-title,
+.tmdb-year,
+.tmdb-runtime {
 	padding: 5px;
 	grid-column: 2;
 	border-radius: 10px;
@@ -36,16 +36,17 @@
 	justify-content: center;
 }
 
-.imdb-genre {
+.tmdb-genre {
 	grid-column: 5;
 	grid-row: span 3;
 	border-radius: 10px;
+	margin-bottom: 2px;
 	background-color: #bbb;
 	justify-content: center;
 	white-space: pre-wrap;
 }
 
-.imdb-plot {
+.tmdb-plot {
 	grid-column: span 4;
 	border-radius: 10px;
 	background-color: #bbb;
@@ -54,9 +55,9 @@
 	padding: 20px;
 }
 
-.imdb-score {
+.tmdb-score {
 	grid-column: span 2;
-	background-color: #222;
+	background-color: #032541;
 	color: white;
 	justify-content: center;
 	gap: 10px;
@@ -78,7 +79,7 @@
 	height: 100%;
 }
 
-.rottom-score img {
+.tmdb-score img, .rottom-score img {
 	height: 24px;
 }
 
@@ -98,7 +99,7 @@
 	.media-poster img {
 	}
 
-	.imdb-title {
+	.tmdb-title {
 		grid-column: 3 / span 2;
 		margin-bottom: 10px;
 		font-size: 1.25em;
@@ -106,27 +107,27 @@
 		text-align: center;
 	}
 
-	.imdb-year {
+	.tmdb-year {
 		grid-column: 3;
 		grid-row: 2;
 		margin: 0 10px 10px 0;
 	}
 
-	.imdb-runtime {
+	.tmdb-runtime {
 		grid-column: 3;
 		grid-row: 3;
 		margin: 0 10px 0 0;
 	}
 
-	.imdb-genre {
+	.tmdb-genre {
 		grid-column: 4;
 		grid-row: span 2;
 		margin: 0 0 0 10px;
 	}
 
-	.imdb-plot {}
+	.tmdb-plot {}
 
-	.imdb-score,
+	.tmdb-score,
 	.rottom-score {
 		font-size: 1.25em;
 	}

@@ -101,7 +101,7 @@ app.get('/imdb/media/:mediaId', async (req, res) => {
 
 app.get('/rottom/media/:contentType/:mediaId/:year', async (req, res) => {
 	const type = req.params.contentType === 'movie' || req.params.contentType === 'tvMovie' ? 'm' : 
-		req.params.contentType === 'tvSeries' ? 'tv' : null;
+		req.params.contentType === 'tv' ? 'tv' : null;
 	const id = req.params.mediaId;
 	const year = req.params.year;
 	const formattedMediaId = id.replace(/[^a-zA-Z0-9\s]/g, '').replace(/ /g, '_');
